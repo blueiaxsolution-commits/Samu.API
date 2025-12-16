@@ -1,0 +1,6 @@
+@Samu.API_HostAddress = http://localhost:5088
+
+GET {{Samu.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
