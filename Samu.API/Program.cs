@@ -25,7 +25,7 @@ var videos = new List<Video>
         Title = "Síndrome do Pânico no Trabalho",
         Description = "Crises de pânico, sintomas físicos e psicológicos no ambiente profissional.",
         Category = "Ansiedade",
-        Url = "https://od.lk/d/NDhfNzEzMjk5NjVf/WhatsApp%20Video%202025-12-15%20at%2011.40.28.mp4",
+        Url = "https://od.lk/d/NDhfNzEzNDUxMzlf/01791572_buena4-2048x1024.mp4",
         Date = DateTime.UtcNow.AddDays(-30)
     },
 
@@ -35,7 +35,7 @@ var videos = new List<Video>
         Title = "Ansiedade Generalizada no Trabalho",
         Description = "Preocupação excessiva, tensão constante e impacto no desempenho profissional.",
         Category = "Ansiedade, Estresse",
-        Url = "https://od.lk/d/NDhfNzEzMzI4MTNf/WhatsApp%20Video%202025-12-16%20at%2015.52.57%20%281%29.mp4",
+        Url = "https://od.lk/d/NDhfNzEzNDUxMzZf/01793293_8_VR_306-2048x1024.mp4",
         Date = DateTime.UtcNow.AddDays(-28)
     },
 
@@ -45,7 +45,7 @@ var videos = new List<Video>
         Title = "Síndrome de Burnout",
         Description = "Esgotamento emocional, físico e mental causado por estresse ocupacional.",
         Category = "Burnout, Ansiedade, Estresse",
-        Url = "https://od.lk/d/NDhfNzEzMzI4MTRf/WhatsApp%20Video%202025-12-16%20at%2015.53.04.mp4",
+        Url = "https://od.lk/d/NDhfNzEzNDUxNDBf/01849920_ATM00301-Bavaria-Scenic-Meadow-In-Bavarian-Alps-RM-4096x2048-29-MD1-2048x1024.mp4",
         Date = DateTime.UtcNow.AddDays(-25)
     },
 
@@ -55,7 +55,7 @@ var videos = new List<Video>
         Title = "Estresse Crônico no Trabalho",
         Description = "Sobrecarga contínua que afeta a saúde mental e emocional.",
         Category = "Estresse",
-        Url = "https://od.lk/d/NDhfNzEzMzI4MTdf/WhatsApp%20Video%202025-12-16%20at%2015.53.29.mp4",
+        Url = "https://od.lk/d/NDhfNzEzNDUxNDFf/01849947_ATM00449-Australia-Behind-The-Waterfall-Curtain-2103-4096x2048--MD1-2048x1024.mp4",
         Date = DateTime.UtcNow.AddDays(-22)
     },
 
@@ -65,7 +65,7 @@ var videos = new List<Video>
         Title = "Depressão Relacionada ao Trabalho",
         Description = "Desânimo, perda de interesse e queda de produtividade.",
         Category = "Depressão, Relacionamentos, Ansiedade",
-        Url = "https://od.lk/d/NDhfNzEzMzI4MjBf/WhatsApp%20Video%202025-12-16%20at%2015.56.35.mp4",
+        Url = "https://od.lk/d/NDhfNzEzNDUxMzhf/02074983_4kVRBR49-1920x960.mp4",
         Date = DateTime.UtcNow.AddDays(-20)
     },
 
@@ -75,7 +75,7 @@ var videos = new List<Video>
         Title = "Assédio Moral no Trabalho",
         Description = "Impactos psicológicos de relações profissionais abusivas.",
         Category = "Relacionamentos, Ansiedade",
-        Url = "https://od.lk/d/NDhfNzEzMzI4MzNf/WhatsApp%20Video%202025-12-16%20at%2016.00.19.mp4",
+        Url = "https://drive.google.com/uc?export=download&id=1rLE_ttMYu_L378bCeTIywp1bWVENIVK0",
         Date = DateTime.UtcNow.AddDays(-15)
     }
 };
